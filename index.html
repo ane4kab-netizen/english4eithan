@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eitan's English Adventure</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="game-container">
+        <header class="glass-panel">
+            <h1 id="level-indicator">Level 1: Match Words</h1>
+            <p id="clue-text">Match the floating words with their meanings!</p>
+        </header>
+
+        <div id="floating-area">
+            <!-- Dynamic physics elements injected here (Levels 1 & 2) -->
+        </div>
+        
+        <div id="static-word-bank" style="display:none;">
+            <!-- Static words injected here (Level 3) -->
+        </div>
+
+        <div id="level5-picture" style="display:none;" class="picture-container"></div>
+
+        <div id="level6-area" style="display:none;"></div>
+
+        <div id="level7-area" style="display:none;"></div>
+
+        <footer class="glass-panel" id="docking-area" style="display:none;">
+            <!-- Slots injected here (Levels 2 & 3) -->
+        </footer>
+
+        <footer class="glass-panel" id="level4-area" style="display:none;">
+            <!-- Sentence gap layout injected here (Level 4) -->
+        </footer>
+    </div>
+    
+    <div id="celebration-overlay">
+        <h2 id="celebration-text">Great Job!</h2>
+        <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Hint Modal -->
+    <div id="hint-modal" class="hidden">
+        <div class="hint-content glass-panel">
+            <h2 id="hint-title">Hint</h2>
+            <div id="hint-tier-1" class="hint-tier"></div>
+            <div id="hint-tier-2" class="hint-tier hidden"></div>
+            <div class="hint-buttons">
+                <button id="hint-next-btn">Need more help?</button>
+                <button id="hint-close-btn">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

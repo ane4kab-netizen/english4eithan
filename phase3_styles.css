@@ -1,0 +1,126 @@
+
+/* Phase 3 Styles */
+/* Level 5 Picture */
+.picture-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 8rem;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+/* Level 6 Sentence Sorter */
+#level6-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    width: 100%;
+}
+.sentence-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+}
+.number-slot {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 2rem;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+}
+.sentence-dropzone {
+    flex-grow: 1;
+    min-height: 80px;
+    border-radius: 15px;
+    border: 3px dashed rgba(255,255,255,0.5);
+    background: rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: all 0.3s;
+}
+.sentence-dropzone.drag-over {
+    background: rgba(0, 229, 255, 0.3);
+    border-color: #00e5ff;
+}
+.draggable-sentence {
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #8a2387, #e94057);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: grab;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    user-select: none;
+    border: 2px solid rgba(255,255,255,0.4);
+}
+.draggable-sentence:active {
+    cursor: grabbing;
+}
+.sentence-dropzone.filled {
+    border: 3px solid #00ff88;
+    background: rgba(0, 255, 136, 0.2);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+/* Level 7 Cloze Passage */
+#level7-area {
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(0,0,0,0.4);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.1);
+    line-height: 2.5;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+.cloze-slot {
+    display: inline-flex;
+    min-width: 120px;
+    height: 50px;
+    border-radius: 10px;
+    border: 3px dashed #ff9966;
+    background: rgba(0,0,0,0.3);
+    vertical-align: middle;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+    color: rgba(255, 153, 102, 0.5);
+    transition: all 0.3s ease;
+    font-size: 1.5rem;
+}
+.cloze-slot.drag-over {
+    background: rgba(255, 153, 102, 0.3);
+    border-color: #ff5e62;
+    transform: scale(1.05);
+}
+.cloze-slot.filled {
+    border: 3px solid #00ff88;
+    background: rgba(0, 255, 136, 0.2);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+    text-shadow: 0 0 5px #fff;
+    transform: scale(1.1);
+}
